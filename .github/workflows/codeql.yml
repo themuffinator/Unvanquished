@@ -5,8 +5,7 @@ on:
     branches: [ "master", "for-*.*.*/sync" ]
   pull_request:
     branches: [ "master", "for-*.*.*/sync" ]
-  schedule:
-    - cron: '43 14 * * 2'
+  workflow_dispatch:
 
 jobs:
   analyze:
